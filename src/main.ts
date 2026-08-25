@@ -144,7 +144,7 @@ function renderPaths(lexeme: Lexeme): void {
     modern.className = "modern";
     modern.textContent = path.modern;
 
-    article.append(heading, list, note, modern);
+    article.append(heading, list, modern, note);
     pathsEl.append(article);
   });
 }
