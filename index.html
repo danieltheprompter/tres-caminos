@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Tres Caminos — a small interactive museum of inherited Latin words in Spanish, Portuguese, and French."
+    />
+    <title>Tres Caminos</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#search">Skip to the word</a>
+
+    <header class="mast">
+      <p class="museum">Tres Caminos</p>
+      <p class="tag">A small museum of inherited words</p>
+    </header>
+
+    <main>
+      <section class="exhibit" aria-live="polite">
+        <h1 class="latin" id="latin">OCTŌ</h1>
+        <p class="gloss" id="gloss">eight</p>
+      </section>
+
+      <section class="query" aria-label="Choose a Latin word">
+        <label class="search-label" for="search">Latin</label>
+        <input
+          id="search"
+          name="search"
+          type="search"
+          spellcheck="false"
+          autocomplete="off"
+          autocapitalize="off"
+          placeholder="octō, noctem, aquam…"
+          value="octō"
+        />
+        <p class="keys">Arrows move the labels. Enter plays. Slash searches.</p>
+        <div class="chips" id="chips" role="listbox" aria-label="Example words"></div>
+      </section>
+
+      <div
+        class="segmented"
+        id="segmented"
+        role="tablist"
+        aria-label="Language"
+      >
+        <button type="button" role="tab" aria-selected="true" data-lang="es">Español</button>
+        <button type="button" role="tab" aria-selected="false" data-lang="pt">Português</button>
+        <button type="button" role="tab" aria-selected="false" data-lang="fr">Français</button>
+      </div>
+
+      <div class="empty" id="empty" hidden></div>
+
+      <section class="paths" id="paths" aria-label="Three inherited paths"></section>
+
+      <div class="actions">
+        <button type="button" id="replay">Replay</button>
+        <button type="button" id="random">Random</button>
+      </div>
+    </main>
+
+    <footer>
+      <p>Inherited words only. Borrowings and irregulars are another museum.</p>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
